@@ -6,7 +6,7 @@ I work across Python development, data analysis and AI evaluation. I enjoy turni
 
 My background includes 4+ years across freelance data projects, Python development and analytics, with recent specialisation in LLM coding benchmarks and reinforcement learning environments.
 
-[Portfolio](https://casey-otieno.github.io/) · [Kaggle](https://www.kaggle.com/caseyotieno) · [Email](mailto:case4153@gmail.com)
+[Portfolio](https://casey-otieno.github.io/caseyotieno.github.io/) · [Kaggle](https://www.kaggle.com/caseyotieno) · [Email](mailto:case4153@gmail.com)
 
 ## What I work on
 

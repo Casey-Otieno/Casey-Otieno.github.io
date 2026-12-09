@@ -1,8 +1,8 @@
 # Casey Otieno — Data Science & AI Portfolio
 
-A responsive personal portfolio for my data science, Python development, AI evaluation and language-data work.
+A dark, responsive engineering portfolio for my data science, Python development, AI evaluation and language-data work. Includes an animated SVG workflow illustration, project filters, detailed case studies and public Kaggle notebooks.
 
-**Website address after publishing:** https://casey-otieno.github.io/
+**Website address after publishing:** https://casey-otieno.github.io/caseyotieno.github.io/
 
 - [GitHub](https://github.com/Casey-Otieno)
 - [Kaggle](https://www.kaggle.com/caseyotieno)
@@ -32,7 +32,7 @@ On Linux/macOS, use `python3 -m http.server 8000`.
 
 Follow [PUBLISH.md](PUBLISH.md) for the exact Windows commands and GitHub settings.
 
-The repository name for the root personal site is **`Casey-Otieno.github.io`**, including the hyphen in the GitHub username. The older `caseyotieno.github.io` repository is a different repository name.
+This build targets your existing **`Casey-Otieno/caseyotieno.github.io`** repository. The repository page displays source files; GitHub Pages serves the portfolio at the separate website address above. Keep `index.html` at the repository root and publish from **main / (root)**.
 
 ## Edit the content
 
@@ -65,7 +65,7 @@ There is no analytics script, tracking pixel, contact-form service or external f
 
 ## Technical checks
 
-All seven HTML pages were checked for local files, fragment links and a single main heading. JavaScript syntax was checked with Node. The CSS includes mobile layouts, visible keyboard focus, reduced-motion support and print styles. Interactive browser and viewport checks could not be run in the preparation environment, so preview locally and try the menu, filters and résumé print view before publishing. GitHub Pages deployment takes place after the owner pushes the code and enables Pages.
+All seven HTML pages were checked for local files, fragment links and a single main heading. JavaScript syntax was checked with Node. The CSS includes mobile layouts, visible keyboard focus, reduced-motion support and print styles. The hero diagram is illustrative; its animation is decorative and does not display live execution or telemetry. Interactive browser and viewport checks could not be run in the preparation environment, so preview locally and try the menu, filters and résumé print view before publishing. GitHub Pages deployment takes place after the owner pushes the code and enables Pages.
 
 ## GitHub profile README
 
