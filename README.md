@@ -1,6 +1,6 @@
 # Casey Otieno | Data Scientist & AI/ML Engineer
 
-[**View my portfolio ↗**](https://casey-otieno.github.io/caseyotieno.github.io/) · [Kaggle](https://www.kaggle.com/caseyotieno) · [GitHub](https://github.com/Casey-Otieno) · [Email](mailto:case4153@gmail.com)
+[**View my portfolio ↗**](https://casey-otieno.github.io/) · [Kaggle](https://www.kaggle.com/caseyotieno) · [GitHub](https://github.com/Casey-Otieno) · [Email](mailto:case4153@gmail.com)
 
 I’m a data scientist and AI/ML engineer based in Nairobi, Kenya, with 4+ years across data projects, Python development and analytics. My work focuses on machine learning, AI evaluation, coding benchmarks and retrieval systems. I enjoy turning complex problems into reproducible workflows and clear, testable results.
 
